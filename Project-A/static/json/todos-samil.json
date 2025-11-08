@@ -1,0 +1,221 @@
+{
+    "Comments": [
+        "SPORT= Push-Up 15x 💪, Pull-up 10x 💪, FirazZahabi 30x, FirazWalkingZahabi 🚶‍♂️"
+    ],
+    "TODOS": {
+        "Minggu": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "Bahasa Arab 🇸🇦",
+                "Adab ❤️",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌",
+                "Tidur siang - BAGUS!!! 😴"
+            ],
+            "02:55 PM": [
+                "Essential grammar in use 📘",
+                "Kitabah 📝",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Istirahat 😌"
+            ],
+            "07:00 PM": [
+                "Lanjutin Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        },
+
+        "Senin": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "PAI 🕌",
+                "Matematik Kumon ✏️",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "08:15 AM": [
+                "MAT ( HSIN ) ➗"
+            ],
+            "09:15": [
+                "Quan ( HSIN ) 📚"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌",
+                "Tidur siang - BAGUS!!! 😴"
+            ],
+            "02:55 PM": [
+                "Bahasa Arab 🇸🇦",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Makan 🍽️"
+            ],
+            "07:00 PM": [
+                "Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        },
+
+        "Selasa": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "Matematik HSIN ➗",
+                "Bahasa Indonesia 📚",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "08:15 AM": [
+                "Bahasa Indonesia ( HSIN ) 📚"
+            ],
+            "10:45": [
+                "PAI ( HSIN ) 🕌"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌"
+            ],
+            "01:10 PM": [
+                "Quran ( HSIN ) 📖"
+            ],
+            "02:55 PM": [
+                "Bahasa Inggris 🇬🇧",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Makan 🍽️"
+            ],
+            "07:00 PM": [
+                "Lanjutin Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        },
+
+        "Rabu": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "PAI 🕌",
+                "Turkce 🇹🇷",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "08:15 AM": [
+                "Bahasa Arab ( HSIN ) 🇸🇦"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌",
+                "Tidur siang - BAGUS!!! 😴"
+            ],
+            "02:55 PM": [
+                "Okuma 📖",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Makan 🍽️"
+            ],
+            "07:00 PM": [
+                "Lanjutin Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        },
+
+        "Kamis": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "Kitabah 📝",
+                "Adab ❤️",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "08:15 AM": [
+                "PAI ( HSIN ) 🕌"
+            ],
+            "10:45": [
+                "Bahasa Arab ( HSIN ) 🇸🇦"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌",
+                "Tidur siang - BAGUS!!! 😴"
+            ],
+            "02:55 PM": [
+                "Yazma ✍️",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Makan 🍽️"
+            ],
+            "07:00 PM": [
+                "Lanjutin Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        },
+
+        "Jumat": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "Kahf 📜",
+                "Shalawat 100x 🤲",
+                "Quran 📖",
+                "Sport 💪",
+                "Mandi 💦",
+                "Jumatan 🕌"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌",
+                "Tidur siang - BAGUS!!! 😴"
+            ],
+            "02:55 PM": [
+                "Yazma ✍️",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Makan 🍽️"
+            ],
+            "07:00 PM": [
+                "Lanjutin Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        },
+
+        "Sabtu": {
+            "04:30 AM": [
+                "Bebasin Budak 📿",
+                "PAI 🕌",
+                "Matematik Kumon ✏️",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "12:00 PM": [
+                "Makan 🍽️",
+                "Istirahat 😌",
+                "Tidur siang - BAGUS!!! 😴"
+            ],
+            "02:55 PM": [
+                "Okuma 📖",
+                "Sport 💪",
+                "Quran 📖"
+            ],
+            "06:00 PM": [
+                "Makan 🍽️"
+            ],
+            "07:00 PM": [
+                "Lanjutin Istirahat 😌",
+                "Tidur 🌙"
+            ]
+        }
+    }
+}

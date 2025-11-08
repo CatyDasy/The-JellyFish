@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+
+<html lang="tr"></html>
+<head>
+    <meta charset="UTF-8">
+    <title>Samil'ın Yapılacaklar Listesi</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <h1>Samil'ın Yapılacaklar Listesi</h1>
+    <h2>Gun:</h2>
+    <p>{{ day }}</p>
+    <h2>Saat:</h2>
+    <p>{{ date }}</p>
+    <h3>Yapılacaklar:</h3>
+    <ul>
+        {% for todo in todos %}
+            <li>{{ todo }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
